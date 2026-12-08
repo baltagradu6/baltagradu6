@@ -1,4 +1,4 @@
-<img src="banner_matrix.png" width="100%" alt="Banner" />
+<img src="banner_matrix.gif" width="100%" alt="Banner" />
 
 <div align="center">
 
