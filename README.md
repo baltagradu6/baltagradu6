@@ -6,16 +6,7 @@
 
 </div>
 
-```bash
-$ whoami
-baltagradu6
 
-$ cat status.txt
-Scriu cod, stric lucruri, le repar si invat din ele.
-
-$ ./motivatie.sh
-[##########] 100% - inca un commit
-```
 
 <div align="center">
 
